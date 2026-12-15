@@ -1,21 +1,21 @@
 # PLM Nexus
 
-We are an independent engineering team based in Luxembourg. We customize, integrate and upgrade Siemens Teamcenter and Active Workspace for manufacturers.
+**Industrial software engineering. PLM expertise. AI-native development.**
 
-## How we work
+Based in Luxembourg, working worldwide.
 
-For a document import in Active Workspace, a successful upload is only the first check. Can the engineer open the right drawing from the right item revision?
+We bring together industrial PLM expertise, software engineering and artificial intelligence to build and evolve engineering systems.
 
-We agree on those checks before writing code and use them again at handover. AI helps us investigate issues, develop changes and test them. Our engineers make the decisions and take responsibility for the result.
+Our core expertise spans Siemens Teamcenter, Active Workspace, enterprise integrations and engineering process automation.
 
-[Selected industrial work](https://plmnexus.com/en/work) · [Our method](https://plmnexus.com/en/method) · [Teamcenter field notes](https://plmnexus.com/en/blog)
+### Engineering beyond consulting
 
-## Open source
+We invest in reusable software, AI agents and engineering tools that extend what our teams can deliver.
 
-Our founder, [Herbert Huerto](https://github.com/HerbertHuerto), contributes fixes and regression tests to OpenClaw. For example, [this fix](https://github.com/openclaw/openclaw/pull/202255) keeps the code under review visible when you send a message.
+We believe domain expertise and artificial intelligence belong together.
 
-[Herbert’s merged contributions to OpenClaw](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3AHerbertHuerto+is%3Amerged)
+### Explore
 
----
+[Industrial projects](https://plmnexus.com/en/work) · [Engineering approach](https://plmnexus.com/en/method) · [Technical articles](https://plmnexus.com/en/blog)
 
-[Discuss a Teamcenter project with us](https://plmnexus.com/en/contact)
+Founded by [Herbert Huerto](https://github.com/HerbertHuerto) · [Open source contributions](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3AHerbertHuerto+is%3Amerged)
